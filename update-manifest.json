@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "version": "0.18.0",
-  "releasedAt": "2026-10-15T06:09:01Z",
-  "notesUrl": "https://github.com/schramm42/ogilvy-dist/releases/tag/v0.18.0",
+  "version": "0.19.0",
+  "releasedAt": "2026-12-01T10:27:58Z",
+  "notesUrl": "https://github.com/schramm42/ogilvy-dist/releases/tag/v0.19.0",
   "assets": [
     {
       "platform": "windows/amd64",
       "kind": "installer",
-      "url": "https://github.com/schramm42/ogilvy-dist/releases/download/v0.18.0/Ogilvy-amd64-installer.exe",
-      "size": 27954611,
-      "sha256": "a00bc67727b2ae7902b0da70942ba9381b22567902a4d40d7b63ae6c2753814a"
+      "url": "https://github.com/schramm42/ogilvy-dist/releases/download/v0.19.0/Ogilvy-amd64-installer.exe",
+      "size": 28023912,
+      "sha256": "a99b6edd88db1a3f488207a0dd431682bed0e73dc66cdd36977e8cf07104c39c"
     },
     {
       "platform": "darwin/universal",
       "kind": "dmg",
-      "url": "https://github.com/schramm42/ogilvy-dist/releases/download/v0.18.0/Ogilvy-universal.dmg",
-      "size": 56648197,
-      "sha256": "e7c8566d8c2c9eaf7f783c3791cc09b43ddc561e51ea6c8e6aab76b2b390f9dd"
+      "url": "https://github.com/schramm42/ogilvy-dist/releases/download/v0.19.0/Ogilvy-universal.dmg",
+      "size": 56689041,
+      "sha256": "f843096a0346b51ea3e6982394b6de8b41c00d5608f0233366235753c943921a"
     }
   ]
 }
